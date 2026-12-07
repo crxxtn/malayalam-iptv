@@ -9080,13 +9080,13 @@
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
   </programme>
-  <programme start="2026-12-07 10:30:00" stop="2026-12-07 13:30:00" channel="malayalam-443059">
-    <title>Soorya Gayathri</title>
-    <desc>Dr Balasubrahmaniam, a widower, loses his only son to ragging. Overcome by grief, he sets out to avenge his son&apos;s death and seek justice for his loss.</desc>
-  </programme>
   <programme start="2026-12-07 10:30:00" stop="2026-12-07 11:30:00" channel="malayalam-443059">
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
+  </programme>
+  <programme start="2026-12-07 10:30:00" stop="2026-12-07 13:30:00" channel="malayalam-443059">
+    <title>Soorya Gayathri</title>
+    <desc>Dr Balasubrahmaniam, a widower, loses his only son to ragging. Overcome by grief, he sets out to avenge his son&apos;s death and seek justice for his loss.</desc>
   </programme>
   <programme start="2026-12-07 11:30:00" stop="2026-12-07 12:30:00" channel="malayalam-443059">
     <title>Movie</title>
@@ -26925,12 +26925,12 @@
   <programme start="2026-12-07 07:00:00" stop="2026-12-07 07:30:00" channel="malayalam-443032">
     <title>Pattu Rumaal</title>
   </programme>
-  <programme start="2026-12-07 07:30:00" stop="2026-12-07 08:00:00" channel="malayalam-443032">
-    <title>Pattu Rumaal</title>
-  </programme>
   <programme start="2026-12-07 07:30:00" stop="2026-12-07 10:30:00" channel="malayalam-443032">
     <title>Noon Movie</title>
     <desc>Bringing the best in television.</desc>
+  </programme>
+  <programme start="2026-12-07 07:30:00" stop="2026-12-07 08:00:00" channel="malayalam-443032">
+    <title>Pattu Rumaal</title>
   </programme>
   <programme start="2026-12-07 08:00:00" stop="2026-12-07 08:30:00" channel="malayalam-443032">
     <title>Pattu Rumaal</title>
