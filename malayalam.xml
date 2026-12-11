@@ -2733,7 +2733,15 @@
     <title>Flowers Comedy Ith Item Vere</title>
     <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
   </programme>
+  <programme start="2026-12-10 20:00:00" stop="2026-12-10 20:30:00" channel="malayalam-443062">
+    <title>Flowers Comedy Ith Item Vere</title>
+    <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
+  </programme>
   <programme start="2026-12-10 20:30:00" stop="2026-12-10 21:30:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
+  <programme start="2026-12-10 21:00:00" stop="2026-12-10 21:30:00" channel="malayalam-443062">
     <title>Flowers Top Singer</title>
     <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
   </programme>
@@ -2757,13 +2765,25 @@
     <title>Flowers Top Singer</title>
     <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
   </programme>
+  <programme start="2026-12-11 00:00:00" stop="2026-12-11 00:30:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
   <programme start="2026-12-11 00:30:00" stop="2026-12-11 01:30:00" channel="malayalam-443062">
+    <title>Flowers Comedy Ith Item Vere</title>
+    <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
+  </programme>
+  <programme start="2026-12-11 01:00:00" stop="2026-12-11 01:30:00" channel="malayalam-443062">
     <title>Flowers Comedy Ith Item Vere</title>
     <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
   </programme>
   <programme start="2026-12-11 01:30:00" stop="2026-12-11 02:00:00" channel="malayalam-443062">
     <title>Samrambaka</title>
     <desc>Women entrepreneurs step forward to showcase their innovative business ideas, tackling challenges and proving their skills in a competitive environment while striving for success.</desc>
+  </programme>
+  <programme start="2026-12-11 01:30:00" stop="2026-12-11 02:00:00" channel="malayalam-443062">
+    <title>Student Start Up</title>
+    <desc>The host provides a look into the different innovative start-up ideas developed by students, shedding light on their implementation and significance.</desc>
   </programme>
   <programme start="2026-12-11 02:00:00" stop="2026-12-11 02:30:00" channel="malayalam-443062">
     <title>Devanaadham</title>
@@ -2789,6 +2809,14 @@
     <title>Flowers Top Singer</title>
     <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
   </programme>
+  <programme start="2026-12-11 05:00:00" stop="2026-12-11 05:30:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
+  <programme start="2026-12-11 05:30:00" stop="2026-12-11 06:00:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
   <programme start="2026-12-11 06:00:00" stop="2026-12-11 06:30:00" channel="malayalam-443062">
     <title>Sukhamo Devi</title>
     <desc>Devika is in love with Nandagopan, but Karthikeyan forces her to marry him. She elopes with Nandagopan only to get abandoned by him at the temple, which leads her to marry his friend.</desc>
@@ -2805,9 +2833,33 @@
     <title>Flowers Comedy Ith Item Vere</title>
     <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
   </programme>
+  <programme start="2026-12-11 08:00:00" stop="2026-12-11 08:30:00" channel="malayalam-443062">
+    <title>Flowers Comedy Ith Item Vere</title>
+    <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
+  </programme>
   <programme start="2026-12-11 08:30:00" stop="2026-12-11 11:00:00" channel="malayalam-443062">
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
+  </programme>
+  <programme start="2026-12-11 08:30:00" stop="2026-12-11 09:00:00" channel="malayalam-443062">
+    <title>Mindiyum Paranjum</title>
+    <desc>Sanal travels through Idukki to meet Leena as they both reflect on their shared past.</desc>
+  </programme>
+  <programme start="2026-12-11 09:00:00" stop="2026-12-11 09:30:00" channel="malayalam-443062">
+    <title>Mindiyum Paranjum</title>
+    <desc>Sanal travels through Idukki to meet Leena as they both reflect on their shared past.</desc>
+  </programme>
+  <programme start="2026-12-11 09:30:00" stop="2026-12-11 10:00:00" channel="malayalam-443062">
+    <title>Mindiyum Paranjum</title>
+    <desc>Sanal travels through Idukki to meet Leena as they both reflect on their shared past.</desc>
+  </programme>
+  <programme start="2026-12-11 10:00:00" stop="2026-12-11 10:30:00" channel="malayalam-443062">
+    <title>Mindiyum Paranjum</title>
+    <desc>Sanal travels through Idukki to meet Leena as they both reflect on their shared past.</desc>
+  </programme>
+  <programme start="2026-12-11 10:30:00" stop="2026-12-11 11:00:00" channel="malayalam-443062">
+    <title>Uppum Mulakum</title>
+    <desc>Balachandran and Neelima, who face many challenges to earn a living, aim to successfully fulfil their wish of going to a foreign country.</desc>
   </programme>
   <programme start="2026-12-11 11:00:00" stop="2026-12-11 11:30:00" channel="malayalam-443062">
     <title>Uppum Mulakum</title>
@@ -2840,6 +2892,18 @@
   <programme start="2026-12-11 14:30:00" stop="2026-12-11 16:00:00" channel="malayalam-443062">
     <title>Top Singer 7</title>
   </programme>
+  <programme start="2026-12-11 14:30:00" stop="2026-12-11 15:00:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
+  <programme start="2026-12-11 15:00:00" stop="2026-12-11 15:30:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
+  <programme start="2026-12-11 15:30:00" stop="2026-12-11 16:00:00" channel="malayalam-443062">
+    <title>Flowers Top Singer</title>
+    <desc>Talented young singers compete against each other as they perform on stage in front of a panel of judges to emerge victorious and win the title.</desc>
+  </programme>
   <programme start="2026-12-11 16:00:00" stop="2026-12-11 16:30:00" channel="malayalam-443062">
     <title>Mahalakshmi</title>
     <desc>Mahalakshmi faces the consequences of her stepfather&apos;s actions with strength, while Kannan, who survives an unexpected tragedy, becomes her unexpected support in a journey of survival.</desc>
@@ -2852,13 +2916,25 @@
     <title>Flowers Comedy Ith Item Vere</title>
     <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
   </programme>
+  <programme start="2026-12-11 17:30:00" stop="2026-12-11 18:00:00" channel="malayalam-443062">
+    <title>Flowers Comedy Ith Item Vere</title>
+    <desc>Comedians take the stage and perform hilarious skits, showcasing their talent and attempting to impress the judges, in order to win the competition.</desc>
+  </programme>
   <programme start="2026-12-11 18:00:00" stop="2026-12-11 19:00:00" channel="malayalam-443062">
+    <title>Flowers Comedy Golden Moments</title>
+    <desc>Revisit the best moments of the show &apos;Flowers Comedy,&apos; where comedians put on their greatest skits and performances for the audience.</desc>
+  </programme>
+  <programme start="2026-12-11 18:30:00" stop="2026-12-11 19:00:00" channel="malayalam-443062">
     <title>Flowers Comedy Golden Moments</title>
     <desc>Revisit the best moments of the show &apos;Flowers Comedy,&apos; where comedians put on their greatest skits and performances for the audience.</desc>
   </programme>
   <programme start="2026-12-11 19:00:00" stop="2026-12-11 19:30:00" channel="malayalam-443062">
     <title>Flowers Comedy Golden Moments</title>
     <desc>Revisit the best moments of the show &apos;Flowers Comedy,&apos; where comedians put on their greatest skits and performances for the audience.</desc>
+  </programme>
+  <programme start="2026-12-11 19:00:00" stop="2026-12-11 19:30:00" channel="malayalam-443062">
+    <title>Flowers Comedy Golden Punch</title>
+    <desc>Bringing the best in television.</desc>
   </programme>
   <programme start="2026-12-11 19:30:00" stop="2026-12-11 20:30:00" channel="malayalam-443062">
     <title>Flowers Comedy Ith Item Vere</title>
@@ -7303,8 +7379,14 @@
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
   </programme>
   <programme start="2026-12-12 03:30:00" stop="2026-12-12 04:00:00" channel="malayalam-443054">
+    <title>Njaan Gandharvan</title>
+  </programme>
+  <programme start="2026-12-12 03:30:00" stop="2026-12-12 04:00:00" channel="malayalam-443054">
     <title>DD Grooves</title>
     <desc>A comprehensive compilation of the latest and most popular songs sung by famous bands and artists from around the world.</desc>
+  </programme>
+  <programme start="2026-12-12 04:00:00" stop="2026-12-12 04:30:00" channel="malayalam-443054">
+    <title>Gandharava Viral Thotta Poonilavu</title>
   </programme>
   <programme start="2026-12-12 04:00:00" stop="2026-12-12 04:30:00" channel="malayalam-443054">
     <title>Stage Show</title>
@@ -7313,6 +7395,10 @@
   <programme start="2026-12-12 04:30:00" stop="2026-12-12 05:30:00" channel="malayalam-443054">
     <title>Samakalikam</title>
     <desc>The host sheds light on the latest political, sports, entertainment and socio-economic updates from across the country and the world.</desc>
+  </programme>
+  <programme start="2026-12-12 05:30:00" stop="2026-12-12 06:30:00" channel="malayalam-443054">
+    <title>Samoohyapadam</title>
+    <desc>The host invites experts from various fields to discuss and present their views on different social issues plaguing society.</desc>
   </programme>
   <programme start="2026-12-12 05:30:00" stop="2026-12-12 05:40:00" channel="malayalam-443054">
     <title>Varthakal</title>
@@ -7330,9 +7416,16 @@
     <title>Classical Dance</title>
     <desc>Artists adept in the various forms of Indian classical dance perform an inspiring and captivating recital to enthrall the audience.</desc>
   </programme>
+  <programme start="2026-12-12 07:00:00" stop="2026-12-12 07:30:00" channel="malayalam-443054">
+    <title>Krishi Darshan</title>
+    <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
+  </programme>
   <programme start="2026-12-12 07:05:00" stop="2026-12-12 07:30:00" channel="malayalam-443054">
     <title>Krishi Darshan</title>
     <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
+  </programme>
+  <programme start="2026-12-12 07:30:00" stop="2026-12-12 09:00:00" channel="malayalam-443054">
+    <title>Chembai Music Festival 2026</title>
   </programme>
   <programme start="2026-12-12 07:30:00" stop="2026-12-12 07:40:00" channel="malayalam-443054">
     <title>Varthakal</title>
@@ -7347,8 +7440,16 @@
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
   </programme>
   <programme start="2026-12-12 09:00:00" stop="2026-12-12 09:30:00" channel="malayalam-443054">
+    <title>Science Programme</title>
+    <desc>The host presents the latest updates from the field of science and provides a detailed account of the history and current state of the facts and issues.</desc>
+  </programme>
+  <programme start="2026-12-12 09:00:00" stop="2026-12-12 09:30:00" channel="malayalam-443054">
     <title>Cookery</title>
     <desc>Talented home cooks and professional chefs reveal their culinary secrets, demonstrating simple yet innovative recipes. Their expertise transforms ordinary ingredients into extraordinary dishes.</desc>
+  </programme>
+  <programme start="2026-12-12 09:30:00" stop="2026-12-12 10:30:00" channel="malayalam-443054">
+    <title>DD Talk</title>
+    <desc>The host invites prominent personalities from different fields and engages in a conversation with them on various topics as well as their life experiences.</desc>
   </programme>
   <programme start="2026-12-12 09:30:00" stop="2026-12-12 10:30:00" channel="malayalam-443054">
     <title>Doctors Speak</title>
@@ -7362,6 +7463,13 @@
     <title>Uthrada Chinthu</title>
     <desc>Bringing the best in television.</desc>
   </programme>
+  <programme start="2026-12-12 11:00:00" stop="2026-12-12 11:30:00" channel="malayalam-443054">
+    <title>Njaan Gandharvan</title>
+  </programme>
+  <programme start="2026-12-12 11:30:00" stop="2026-12-12 12:00:00" channel="malayalam-443054">
+    <title>Thulunadinte Pulimukham</title>
+    <desc>Bringing the best in television.</desc>
+  </programme>
   <programme start="2026-12-12 11:30:00" stop="2026-12-12 11:40:00" channel="malayalam-443054">
     <title>Varthakal</title>
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
@@ -7370,9 +7478,17 @@
     <title>Kananaya Thanima</title>
     <desc>The filmmaker explores the traditions, culture and history of the Knanaya community, showcasing their unique and vibrant heritage.</desc>
   </programme>
+  <programme start="2026-12-12 12:00:00" stop="2026-12-12 12:30:00" channel="malayalam-443054">
+    <title>Chinthupattu</title>
+    <desc>Professional singers gather to perform Chinthupattu, showcasing Kerala&apos;s traditional folk music with rhythmic melodies and cultural storytelling.</desc>
+  </programme>
   <programme start="2026-12-12 12:05:00" stop="2026-12-12 12:30:00" channel="malayalam-443054">
     <title>Enswaram</title>
     <desc>Popular and talented playback singers pay tribute to their teachers by singing some of their most favourite Malayalam songs.</desc>
+  </programme>
+  <programme start="2026-12-12 12:30:00" stop="2026-12-12 13:00:00" channel="malayalam-443054">
+    <title>Nattu Vartha</title>
+    <desc>The host highlights pressing local matters, showcasing voices from the ground and exploring how regional decisions impact day-to-day lives.</desc>
   </programme>
   <programme start="2026-12-12 12:30:00" stop="2026-12-12 12:40:00" channel="malayalam-443054">
     <title>Varthakal</title>
@@ -7382,9 +7498,16 @@
     <title>Arthavathinte Kalayum Kaalavum</title>
     <desc>The host interviews an expert to explore key aspects of the female reproductive system and offers viewers valuable insights.</desc>
   </programme>
+  <programme start="2026-12-12 13:00:00" stop="2026-12-12 13:30:00" channel="malayalam-443054">
+    <title>Money Matters with Nikhil</title>
+  </programme>
   <programme start="2026-12-12 13:05:00" stop="2026-12-12 13:30:00" channel="malayalam-443054">
     <title>Siet</title>
     <desc>A subject-matter expert provides a comprehensive overview of various course-related topics in an easy-to-understand manner, using relevant examples.</desc>
+  </programme>
+  <programme start="2026-12-12 13:30:00" stop="2026-12-12 14:00:00" channel="malayalam-443054">
+    <title>Krishi Darshan</title>
+    <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
   </programme>
   <programme start="2026-12-12 13:30:00" stop="2026-12-12 13:40:00" channel="malayalam-443054">
     <title>Varthakal</title>
@@ -7394,9 +7517,16 @@
     <title>Employment News</title>
     <desc>The host presents the latest employment opportunities and vacancies, which are available in an array of government offices.</desc>
   </programme>
+  <programme start="2026-12-12 14:00:00" stop="2026-12-12 14:10:00" channel="malayalam-443054">
+    <title>Employment News</title>
+    <desc>The host presents the latest employment opportunities and vacancies, which are available in an array of government offices.</desc>
+  </programme>
   <programme start="2026-12-12 14:00:00" stop="2026-12-12 14:25:00" channel="malayalam-443054">
     <title>Vaartavali</title>
     <desc>The host presents the latest news, updates and developments on areas like politics, socio-economic issues and current affairs from across the nation.</desc>
+  </programme>
+  <programme start="2026-12-12 14:10:00" stop="2026-12-12 14:25:00" channel="malayalam-443054">
+    <title>Ayyappa song</title>
   </programme>
   <programme start="2026-12-12 14:25:00" stop="2026-12-12 14:30:00" channel="malayalam-443054">
     <title>Sabarimala Visheshangal</title>
@@ -7407,8 +7537,15 @@
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
   </programme>
   <programme start="2026-12-12 15:00:00" stop="2026-12-12 15:30:00" channel="malayalam-443054">
+    <title>Le Me Explain</title>
+  </programme>
+  <programme start="2026-12-12 15:00:00" stop="2026-12-12 15:30:00" channel="malayalam-443054">
     <title>Enswaram</title>
     <desc>Popular and talented playback singers pay tribute to their teachers by singing some of their most favourite Malayalam songs.</desc>
+  </programme>
+  <programme start="2026-12-12 15:30:00" stop="2026-12-12 16:00:00" channel="malayalam-443054">
+    <title>Njaan Kanda Lokam</title>
+    <desc>Explore insightful biographical narratives, life journeys, and personal experiences shared by legendary personalities from various fields.</desc>
   </programme>
   <programme start="2026-12-12 15:30:00" stop="2026-12-12 16:00:00" channel="malayalam-443054">
     <title>Visesha Kazchakal</title>
@@ -7418,6 +7555,10 @@
     <title>IFFK - Report</title>
     <desc>The host presents latest updates and key developments pertaining to the International Film Festival of Kerala, a platform to celebrate cinematic excellence.</desc>
   </programme>
+  <programme start="2026-12-12 16:00:00" stop="2026-12-12 16:30:00" channel="malayalam-443054">
+    <title>Heritage Bites</title>
+    <desc>The host explores the rich heritage, monuments and history of the region, while highlighting the glorious traditions and customs of the people.</desc>
+  </programme>
   <programme start="2026-12-12 16:30:00" stop="2026-12-12 17:00:00" channel="malayalam-443054">
     <title>Ullekham Kavithayile Velichangal</title>
     <desc>The host explains the importance of poetry, followed by individuals who sing various verses from poems and showcase their talent.</desc>
@@ -7425,6 +7566,10 @@
   <programme start="2026-12-12 17:00:00" stop="2026-12-12 17:30:00" channel="malayalam-443054">
     <title>Amrutha Bharatham</title>
     <desc>The host sheds light on numerous top stories, including updates about significant developments taking place in the country.</desc>
+  </programme>
+  <programme start="2026-12-12 17:00:00" stop="2026-12-12 17:30:00" channel="malayalam-443054">
+    <title>Akkidippuram Panchayath</title>
+    <desc>Bringing the best in television.</desc>
   </programme>
   <programme start="2026-12-08 01:00:00" stop="2026-12-08 01:30:00" channel="malayalam-443053">
     <title>Big News</title>
@@ -11322,7 +11467,17 @@
     <title>Happy Birthday</title>
     <desc>Children celebrate their birthdays with a heart-touching note from their loved ones on the occasion of the special memorable day.</desc>
   </programme>
+  <programme start="2026-12-12 03:33:00" stop="2026-12-12 04:30:00" channel="malayalam-443046">
+    <title>Super Singhoo</title>
+  </programme>
   <programme start="2026-12-12 03:33:00" stop="2026-12-12 05:30:00" channel="malayalam-443046">
+    <title>Heidi</title>
+    <desc>Heidi lives in Frankfurt and has a friend, Clara. However, after spending time at her grandfather&apos;s place in the countryside, she yearns to go back and spend time in the open mountain pasture.</desc>
+  </programme>
+  <programme start="2026-12-12 04:30:00" stop="2026-12-12 05:30:00" channel="malayalam-443046">
+    <title>Akira And Mowgli</title>
+  </programme>
+  <programme start="2026-12-12 05:30:00" stop="2026-12-12 11:00:00" channel="malayalam-443046">
     <title>Heidi</title>
     <desc>Heidi lives in Frankfurt and has a friend, Clara. However, after spending time at her grandfather&apos;s place in the countryside, she yearns to go back and spend time in the open mountain pasture.</desc>
   </programme>
@@ -11334,22 +11489,46 @@
     <desc>Heidi lives in Frankfurt and has a friend, Clara. However, after spending time at her grandfather&apos;s place in the countryside, she yearns to go back and spend time in the open mountain pasture.</desc>
   </programme>
   <programme start="2026-12-12 11:00:00" stop="2026-12-12 11:30:00" channel="malayalam-443046">
+    <title>Fun Fiesta</title>
+  </programme>
+  <programme start="2026-12-12 11:00:00" stop="2026-12-12 11:30:00" channel="malayalam-443046">
     <title>Best of Back to School</title>
   </programme>
   <programme start="2026-12-12 11:30:00" stop="2026-12-12 11:33:00" channel="malayalam-443046">
     <title>Happy Birthday</title>
     <desc>Children celebrate their birthdays with a heart-touching note from their loved ones on the occasion of the special memorable day.</desc>
   </programme>
+  <programme start="2026-12-12 11:33:00" stop="2026-12-12 12:30:00" channel="malayalam-443046">
+    <title>Akira And Mowgli</title>
+  </programme>
   <programme start="2026-12-12 11:33:00" stop="2026-12-12 15:00:00" channel="malayalam-443046">
     <title>Little Hakka</title>
     <desc>Little Hakka uses her magical &apos;Hakka Hat&apos; to fight evil forces threatening nature in an animated children&apos;s adventure story.</desc>
+  </programme>
+  <programme start="2026-12-12 12:30:00" stop="2026-12-12 13:30:00" channel="malayalam-443046">
+    <title>Super Singhoo</title>
+  </programme>
+  <programme start="2026-12-12 13:30:00" stop="2026-12-12 14:30:00" channel="malayalam-443046">
+    <title>Little Hakka</title>
+    <desc>Little Hakka uses her magical &apos;Hakka Hat&apos; to fight evil forces threatening nature in an animated children&apos;s adventure story.</desc>
+  </programme>
+  <programme start="2026-12-12 14:30:00" stop="2026-12-12 15:30:00" channel="malayalam-443046">
+    <title>Panda and Rooster</title>
+    <desc>A rooster decides to explore the vast landscapes of China. Later, he meets a panda and the two friends begin a journey together.</desc>
   </programme>
   <programme start="2026-12-12 15:00:00" stop="2026-12-12 15:30:00" channel="malayalam-443046">
     <title>Super Singhoo</title>
   </programme>
   <programme start="2026-12-12 15:30:00" stop="2026-12-12 16:30:00" channel="malayalam-443046">
+    <title>Heidi</title>
+    <desc>Heidi lives in Frankfurt and has a friend, Clara. However, after spending time at her grandfather&apos;s place in the countryside, she yearns to go back and spend time in the open mountain pasture.</desc>
+  </programme>
+  <programme start="2026-12-12 15:30:00" stop="2026-12-12 16:30:00" channel="malayalam-443046">
     <title>Baal Veer</title>
     <desc>Ballu is taken to a fairyland where he is blessed with special powers by six fairies, each having her own unique traits. He uses his powers to help good and honest children, including his friends.</desc>
+  </programme>
+  <programme start="2026-12-12 16:30:00" stop="2026-12-12 17:00:00" channel="malayalam-443046">
+    <title>Fun Fiesta</title>
   </programme>
   <programme start="2026-12-12 16:30:00" stop="2026-12-12 17:00:00" channel="malayalam-443046">
     <title>Best of Back to School</title>
