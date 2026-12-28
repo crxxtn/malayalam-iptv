@@ -602,20 +602,20 @@
     <desc>Bringing the best in television.</desc>
   </programme>
   <programme start="2026-12-27 23:00:00" stop="2026-12-27 23:30:00" channel="malayalam-443066">
-    <title>Constable Manju</title>
-    <desc>Once martyred in the line of duty, a constable&apos;s position is inherited by his incorruptible daughter. However, soon, she encounters the benevolent enforcer of a notorious criminal.</desc>
-  </programme>
-  <programme start="2026-12-27 23:00:00" stop="2026-12-27 23:30:00" channel="malayalam-443066">
     <title>Kanyadanam</title>
     <desc>Anandan lovingly raises his five daughters following his wife&apos;s passing. Meanwhile, the principled man provides unwavering affection after their weddings.</desc>
   </programme>
-  <programme start="2026-12-27 23:30:00" stop="2026-12-28 00:00:00" channel="malayalam-443066">
-    <title>Kanyadanam</title>
-    <desc>A father&apos;s world revolves around his five daughters as he raises them with a lot of love. However, he wonders if they will receive the same care when they get married and move in with their in-laws.</desc>
+  <programme start="2026-12-27 23:00:00" stop="2026-12-27 23:30:00" channel="malayalam-443066">
+    <title>Constable Manju</title>
+    <desc>Once martyred in the line of duty, a constable&apos;s position is inherited by his incorruptible daughter. However, soon, she encounters the benevolent enforcer of a notorious criminal.</desc>
   </programme>
   <programme start="2026-12-27 23:30:00" stop="2026-12-28 00:00:00" channel="malayalam-443066">
     <title>Thenmavin Kombath</title>
     <desc>Bringing the best in television.</desc>
+  </programme>
+  <programme start="2026-12-27 23:30:00" stop="2026-12-28 00:00:00" channel="malayalam-443066">
+    <title>Kanyadanam</title>
+    <desc>A father&apos;s world revolves around his five daughters as he raises them with a lot of love. However, he wonders if they will receive the same care when they get married and move in with their in-laws.</desc>
   </programme>
   <programme start="2026-12-28 00:00:00" stop="2026-12-28 00:30:00" channel="malayalam-443066">
     <title>Swayamvarapanthal</title>
@@ -8803,13 +8803,13 @@
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
   </programme>
-  <programme start="2026-12-27 21:30:00" stop="2026-12-27 23:30:00" channel="malayalam-443059">
-    <title>Peterscott</title>
-    <desc>A man hands over a large sum of money to two ladies, assuming they are sent to him by his employer. However, when he realises that he has been cheated, he sets out to look for them.</desc>
-  </programme>
   <programme start="2026-12-27 21:30:00" stop="2026-12-27 22:30:00" channel="malayalam-443059">
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
+  </programme>
+  <programme start="2026-12-27 21:30:00" stop="2026-12-27 23:30:00" channel="malayalam-443059">
+    <title>Peterscott</title>
+    <desc>A man hands over a large sum of money to two ladies, assuming they are sent to him by his employer. However, when he realises that he has been cheated, he sets out to look for them.</desc>
   </programme>
   <programme start="2026-12-27 22:30:00" stop="2026-12-27 23:30:00" channel="malayalam-443059">
     <title>Movie</title>
