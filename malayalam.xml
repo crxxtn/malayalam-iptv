@@ -1121,20 +1121,20 @@
     <desc>Nidhi, a fearless and kind-hearted young woman, marries her soulmate Gowtham. However, soon she finds herself in the middle of family conspiracies aimed at tearing them apart.</desc>
   </programme>
   <programme start="2026-12-29 20:30:00" stop="2026-12-29 21:00:00" channel="malayalam-443066">
+    <title>Thenmavin Kombath</title>
+    <desc>Bringing the best in television.</desc>
+  </programme>
+  <programme start="2026-12-29 20:30:00" stop="2026-12-29 21:00:00" channel="malayalam-443066">
     <title>Swayamvarapanthal</title>
     <desc>Nandini, a devoted village girl, crosses paths with Surya, whose resentment toward his mother drives him to pursue a relationship with her.</desc>
   </programme>
-  <programme start="2026-12-29 20:30:00" stop="2026-12-29 21:00:00" channel="malayalam-443066">
-    <title>Thenmavin Kombath</title>
-    <desc>Bringing the best in television.</desc>
+  <programme start="2026-12-29 21:00:00" stop="2026-12-29 21:30:00" channel="malayalam-443066">
+    <title>Swayamvarapanthal</title>
+    <desc>Nandini, a devoted village girl, crosses paths with Surya, whose resentment toward his mother drives him to pursue a relationship with her.</desc>
   </programme>
   <programme start="2026-12-29 21:00:00" stop="2026-12-29 21:30:00" channel="malayalam-443066">
     <title>Constable Manju</title>
     <desc>Once martyred in the line of duty, a constable&apos;s position is inherited by his incorruptible daughter. However, soon, she encounters the benevolent enforcer of a notorious criminal.</desc>
-  </programme>
-  <programme start="2026-12-29 21:00:00" stop="2026-12-29 21:30:00" channel="malayalam-443066">
-    <title>Swayamvarapanthal</title>
-    <desc>Nandini, a devoted village girl, crosses paths with Surya, whose resentment toward his mother drives him to pursue a relationship with her.</desc>
   </programme>
   <programme start="2026-12-29 21:30:00" stop="2026-12-29 22:00:00" channel="malayalam-443066">
     <title>Hridayam</title>
@@ -11196,13 +11196,13 @@
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
   </programme>
-  <programme start="2026-12-29 19:30:00" stop="2026-12-29 21:30:00" channel="malayalam-443059">
-    <title>Aathmakatha</title>
-    <desc>Kochubaby and Mary, a visually impaired duo, fall in love and get married. Unfortunately, she dies in an accident, and he struggles to look after their only daughter.</desc>
-  </programme>
   <programme start="2026-12-29 19:30:00" stop="2026-12-29 20:30:00" channel="malayalam-443059">
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
+  </programme>
+  <programme start="2026-12-29 19:30:00" stop="2026-12-29 21:30:00" channel="malayalam-443059">
+    <title>Aathmakatha</title>
+    <desc>Kochubaby and Mary, a visually impaired duo, fall in love and get married. Unfortunately, she dies in an accident, and he struggles to look after their only daughter.</desc>
   </programme>
   <programme start="2026-12-29 20:30:00" stop="2026-12-29 21:30:00" channel="malayalam-443059">
     <title>Movie</title>
@@ -30555,12 +30555,12 @@
     <desc>The host travels to various secluded and renowned destinations across the world and explores strange customs and rituals.</desc>
   </programme>
   <programme start="2026-12-29 21:30:00" stop="2026-12-29 22:00:00" channel="malayalam-443039">
-    <title>Palestine</title>
-    <desc>The host gives a detailed report on news pertaining to Palestine while shedding light on crucial updates and developments in the region.</desc>
-  </programme>
-  <programme start="2026-12-29 21:30:00" stop="2026-12-29 22:00:00" channel="malayalam-443039">
     <title>Sahasam</title>
     <desc>Bringing the best in television.</desc>
+  </programme>
+  <programme start="2026-12-29 21:30:00" stop="2026-12-29 22:00:00" channel="malayalam-443039">
+    <title>Palestine</title>
+    <desc>The host gives a detailed report on news pertaining to Palestine while shedding light on crucial updates and developments in the region.</desc>
   </programme>
   <programme start="2026-12-29 22:00:00" stop="2026-12-29 22:30:00" channel="malayalam-443039">
     <title>Sancharam</title>
