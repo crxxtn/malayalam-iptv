@@ -11196,13 +11196,13 @@
     <title>Movie</title>
     <desc>Bringing the best in cinema.</desc>
   </programme>
-  <programme start="2026-12-29 19:30:00" stop="2026-12-29 20:30:00" channel="malayalam-443059">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-  </programme>
   <programme start="2026-12-29 19:30:00" stop="2026-12-29 21:30:00" channel="malayalam-443059">
     <title>Aathmakatha</title>
     <desc>Kochubaby and Mary, a visually impaired duo, fall in love and get married. Unfortunately, she dies in an accident, and he struggles to look after their only daughter.</desc>
+  </programme>
+  <programme start="2026-12-29 19:30:00" stop="2026-12-29 20:30:00" channel="malayalam-443059">
+    <title>Movie</title>
+    <desc>Bringing the best in cinema.</desc>
   </programme>
   <programme start="2026-12-29 20:30:00" stop="2026-12-29 21:30:00" channel="malayalam-443059">
     <title>Movie</title>
@@ -17144,13 +17144,13 @@
     <title>Breaking Hours</title>
     <desc>The anchor presents the most important social, political and economic news and developments from the nation around the world.</desc>
   </programme>
-  <programme start="2026-12-29 06:30:00" stop="2026-12-29 08:30:00" channel="malayalam-443053">
-    <title>Live: Trending News Live</title>
-    <desc>The host presents updates pertaining to the latest developments in the state and interacts with personalities from different fields to learn about their opinions, live.</desc>
-  </programme>
   <programme start="2026-12-29 06:30:00" stop="2026-12-29 07:00:00" channel="malayalam-443053">
     <title>Breaking Hours</title>
     <desc>The anchor presents the most important social, political and economic news and developments from the nation around the world.</desc>
+  </programme>
+  <programme start="2026-12-29 06:30:00" stop="2026-12-29 08:30:00" channel="malayalam-443053">
+    <title>Live: Trending News Live</title>
+    <desc>The host presents updates pertaining to the latest developments in the state and interacts with personalities from different fields to learn about their opinions, live.</desc>
   </programme>
   <programme start="2026-12-29 07:00:00" stop="2026-12-29 07:30:00" channel="malayalam-443053">
     <title>Breaking Hours</title>
